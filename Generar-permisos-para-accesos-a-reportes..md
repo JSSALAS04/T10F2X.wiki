@@ -2,14 +2,33 @@ Para activar permisos de reportes de manera local será necesario comprobar la c
 
 ## Alistamiento
 1. Compruebe que su configuración de Reporting server sea correcta. 
-   * Valide que existan las carpetas _**T10**_ y _**T10hist**_
-   * Si aún no sabe como configurar su reporting server, acceda al siguiente link [Ejemplo link.](ejemplolink.com) 
+  * Valide que existan las carpetas _**T10**_ y _**T10hist**_
+     * Si aún no sabe como configurar su reporting server, acceda al siguiente link [Ejemplo link.](ejemplolink.com) 
 2. Asegurese de conocer la IP de acceso local
 3. Asegurese de conocer las credenciales de acceso al servidor local
-4. Valide en el portal web de CCO si ya existe el dominio y el usuario correspondiente. 
-    * Si aún no sabe como validar el item anterior acceda a la siguiente receta [Ejemplo Link receta CCO]
-(EjemploLinkrecetaCCO.COM)
+4. Valide si ya existe el dominio y el usuario correspondiente. 
+    * Si aún no sabe como validar el item anterior acceda a la siguiente receta [Ejemplo receta Web](EjemplorecetaWeb.com)
 
+## ¿Como generar los permisos?
+1. Diríjase a la barra de busqueda de su navegador y ejecute la URL en el orden: _**IP de la maquina Virtual /Nombre Asignado por defecto por Reporting server.**_
 
+   * Ejemplo: _**`http://10.0.126.89/Reports_SQLEXPRESS`**_.
 
+2. El acceso a la URL deberá autenticarse con las credenciales de  ingreso a la maquina virtual. Para esto requerirá un Usuario y una contraseña conocidas previamente.
 
+   * En caso de no obtener respuesta por su navegador de preferencia, intente otra alternativa de navegadores.
+
+3. En pantalla deberán visualizarse las carpetas existentes dé clic derecho sobre la carpeta _**T10**_ y seleccione la opción _**"Administrar"**_.
+
+4. Seleccione la opción _**"Seguridad"**_ ubicada a lado izquierdo de la pantalla.
+
+5. Seleccione la opción  ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/c_thumb,g_face,w_200/v1571785074/opcion_reporting_aeyesd.jpg)
+  para desplegar el campo de búsqueda de usuarios y los check box de peticiones.
+
+6. En el campo de busqueda ingrese el nombre del dominio, seguido un backslash y luego el nombre del usuario.
+
+    * EJEMPLO: _`F2X\AdminReportes`_
+
+7. Seleccione la opción ![IMAGEN 2](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571785318/opcion_reporting2_othncc.jpg) y dé clic en guardar.
+
+![Imagen](https://cdn.icon-icons.com/icons2/281/PNG/256/Pizza-icon_30282.png)
