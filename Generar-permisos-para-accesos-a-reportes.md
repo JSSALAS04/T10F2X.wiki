@@ -45,5 +45,17 @@ _No olvide que ésta receta puede utilizarla en cualquier estación o CCO._
 Para validar si un usuario ya puede generar reportes puede comprobar 
 
 1. En una nueva pestaña del navegador diríjase a la barra de búsqueda y ejecute la URL en el orden: _**IP de la maquina Virtual:Puerto de red asignado/#/login**_
+
    * **Ejemplo:** `http://10.0.126.89:4200/#/login` 
-2. 
+
+2. En el panel derecho seleccione el panel de _"Peajes"_
+
+![IMAGEN 10](https://res.cloudinary.com/djb5dkbyj/image/upload/c_thumb,w_200,g_face/v1571847780/opcion_reporting4_hg36zo.jpg)
+
+luego dé clic en la opción _"Reportes"_
+
+![IMAGEN 5](https://res.cloudinary.com/djb5dkbyj/image/upload/c_thumb,w_200,g_face/v1571847994/opcion_reporting4_ug1doc.jpg)  
+
+y genere cualquier reporte de las listas desplegables.
+
+_Si al final del procedimiento se evidencia un mensaje de error, por favor comuníquese con su técnico de confianza en F2X._
