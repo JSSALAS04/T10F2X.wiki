@@ -3,11 +3,11 @@ Para activar permisos de reportes de manera local será necesario comprobar la c
 ## Alistamiento
 1. Compruebe que su configuración de Reporting server sea correcta. 
   * Valide que existan las carpetas _**T10**_ y _**T10hist**_
-     * Si aún no sabe como configurar su reporting server, acceda al siguiente link [Ejemplo link.](ejemplolink.com) 
+     * Si aún no sabe como configurar su reporting server, acceda acceda a la siguiente [receta.](ejemplolink.com) 
 2. Asegurese de conocer la IP de acceso local
 3. Asegurese de conocer las credenciales de acceso al servidor local
 4. Valide si ya existe el dominio y el usuario correspondiente. 
-    * Si aún no sabe como validar el item anterior acceda a la siguiente receta [Ejemplo receta Web](EjemplorecetaWeb.com)
+    * Si aún no sabe como validar el item anterior acceda a la siguiente receta [receta](EjemplorecetaWeb.com)
 
 ## ¿Como generar los permisos?
 1. Diríjase a la barra de busqueda de su navegador y ejecute la URL en el orden: _**IP de la maquina Virtual /Nombre Asignado por defecto por Reporting server.**_
@@ -32,3 +32,5 @@ Para activar permisos de reportes de manera local será necesario comprobar la c
 7. Seleccione la opción ![IMAGEN 2](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571785318/opcion_reporting2_othncc.jpg) y dé clic en guardar.
 
 ![Imagen](https://cdn.icon-icons.com/icons2/281/PNG/256/Pizza-icon_30282.png)
+
+## ¿Ya podemos 
