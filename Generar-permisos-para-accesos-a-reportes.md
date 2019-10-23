@@ -2,12 +2,12 @@ Para activar permisos de reportes de manera local será necesario comprobar la c
 
 ## Antes de comenzar...
 1. Asegurese de conocer la IP de acceso local, en caso de no conocerla consulte con su técnico de confianza en F2X.
-2. Genere una conexión con la IP de acceso local utilice herramientas de uso facil, le recomendamos usar TeamViewer, si usted no sabe cómo conectarse con la herramienta mencionada 
-5. Compruebe que su configuración de Reporting server sea correcta. acceda acceda a la siguiente [receta.](ejemplolink.com) .
+2. Genere una conexión con la IP de acceso local utilice herramientas de uso facil, le recomendamos usar TeamViewer, si usted no sabe cómo conectarse con la herramienta mencionada  acceda acceda a la siguiente [receta.](ejemplolink.com) .
+3. Compruebe que su configuración de Reporting server sea correcta.
   * Valide que existan las carpetas _**T10**_ y _**T10hist**_
      * Si aún no sabe como configurar su reporting server, acceda acceda a la siguiente [receta.](ejemplolink.com)  
-6. Asegurese de conocer las credenciales de acceso al servidor local, en caso de no conocerlas consulte con su técnico de confianza en F2X.
-7. Valide si ya existe el dominio y el usuario correspondiente. 
+4. Asegurese de conocer las credenciales de acceso al servidor local, en caso de no conocerlas consulte con su técnico de confianza en F2X.
+5. Valide si ya existe el dominio y el usuario correspondiente. 
     * Si aún no sabe como validar el item anterior acceda a la siguiente receta [receta](EjemplorecetaWeb.com)
 
 ## ¿Como generar los permisos?
