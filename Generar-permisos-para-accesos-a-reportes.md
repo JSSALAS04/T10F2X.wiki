@@ -3,15 +3,13 @@ Para activar permisos de reportes de manera local será necesario comprobar la c
 ## Antes de comenzar...
 1. Asegurese de conocer la IP de acceso local, en caso de no conocerla consulte con su técnico de confianza en F2X.
 2. Genere una conexión con la IP de acceso local utilice herramientas de uso facil, le recomendamos usar TeamViewer, si usted no sabe cómo conectarse con la herramienta mencionada  acceda acceda a la siguiente [receta.](ejemplolink.com) .
-3. Compruebe que su configuración de Reporting server sea correcta.
-  * Valide que existan las carpetas _**T10**_ y _**T10hist**_
-     * Si aún no sabe como configurar su reporting server, acceda acceda a la siguiente [receta.](ejemplolink.com)  
-4. Asegurese de conocer las credenciales de acceso al servidor local, en caso de no conocerlas consulte con su técnico de confianza en F2X.
-5. Valide si ya existe el dominio y el usuario correspondiente. 
+3. Asegurese de conocer las credenciales de acceso al servidor local, en caso de no conocerlas consulte con su técnico de confianza en F2X.
+4. Valide si ya existe el dominio y el usuario correspondiente. 
     * Si aún no sabe como validar el item anterior acceda a la siguiente receta [receta](EjemplorecetaWeb.com)
 
 ## ¿Como generar los permisos?
-1. Diríjase a la barra de busqueda de su navegador y ejecute la URL en el orden: _**IP de la maquina Virtual /Nombre Asignado por defecto por Reporting server.**_
+
+1. Diríjase a la barra de búsqueda de su navegador y ejecute la URL en el orden: _**IP de la maquina Virtual /Nombre Asignado por defecto por Reporting server.**_
 
    * Ejemplo: _**`http://10.0.126.89/Reports_SQLEXPRESS`**_.
 
@@ -19,7 +17,10 @@ Para activar permisos de reportes de manera local será necesario comprobar la c
 
    * En caso de no obtener respuesta por su navegador de preferencia, intente otra alternativa de navegadores.
 
-3. En pantalla deberán visualizarse las carpetas existentes dé clic derecho sobre la carpeta _**T10**_ y seleccione la opción _**"Administrar"**_.
+1. Valide que su configuración de Reporting server cuente con las carpetas _**T10**_ y _**T10hist**_
+     * Si aún no sabe como configurar su reporting server, acceda a la siguiente [receta.](ejemplolink.com)  
+
+3. Dé clic derecho sobre la carpeta _**T10**_ y seleccione la opción _**"Administrar"**_.
 
 4. Seleccione la opción _**"Seguridad"**_ ubicada a lado izquierdo de la pantalla.
 
@@ -34,6 +35,15 @@ Para activar permisos de reportes de manera local será necesario comprobar la c
 
 ![Imagen](https://cdn.icon-icons.com/icons2/281/PNG/256/Pizza-icon_30282.png)
 
+8. Realice nuevamente los pasos 3,4,5,6 y 7 para la carpeta _**T10hist**_.
+
+
+_No olvide que ésta receta puede utilizarla en cualquier estación o CCO._
+
 ## ¿Ya podemos generar reportes?
 
-Para validar si un usuario ya puede 
+Para validar si un usuario ya puede generar reportes puede comprobar 
+
+1. En una nueva pestaña del navegador diríjase a la barra de búsqueda y ejecute la URL en el orden: _**IP de la maquina Virtual:Puerto de red asignado/#/login**_
+   * **Ejemplo:** `http://10.0.126.89:4200/#/login` 
+2. 
