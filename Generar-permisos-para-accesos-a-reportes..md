@@ -1,6 +1,6 @@
 Para activar permisos de reportes de manera local será necesario comprobar la conexión a Internet y tener los siguientes items:
 
-## Alistamiento
+## Antes de comenzar...
 1. Compruebe que su configuración de Reporting server sea correcta. 
   * Valide que existan las carpetas _**T10**_ y _**T10hist**_
      * Si aún no sabe como configurar su reporting server, acceda acceda a la siguiente [receta.](ejemplolink.com) 
@@ -33,4 +33,6 @@ Para activar permisos de reportes de manera local será necesario comprobar la c
 
 ![Imagen](https://cdn.icon-icons.com/icons2/281/PNG/256/Pizza-icon_30282.png)
 
-## ¿Ya podemos 
+## ¿Ya podemos generar reportes?
+
+Para validar si un usuario ya puede 
