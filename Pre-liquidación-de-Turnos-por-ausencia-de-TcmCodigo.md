@@ -80,9 +80,9 @@ En caso que una transacción se quede represada en la base de datos SINCRO de la
 
  ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571955466/DB6_au3v9s.png)
 
-    * Si no sabe cómo pegar un texto por favor pulze las teclas **_Ctrl+V_** o también puede dar clic derecho sobre la 
+   * Si no sabe cómo pegar un texto por favor pulze las teclas **_Ctrl+V_** o también puede dar clic derecho sobre la 
       consulta en blanco y seleccionar la opción **_Copiar_** del menú de opciones.
      
-      ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571955696/DB7_wynnql.png)
+   ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571955696/DB7_wynnql.png)
 
 _El procedimiento almacenado básicamente actualiza el JSON y le asocia el TcmCodigo correcto y corrige la transacción._
