@@ -105,6 +105,7 @@ luego dé clic en la opción _"Gestión turno"_
 
 por último dé clic en la opción  _"Panel Auditoria"_ o _"Panel Auditoria turno"_ y filtre por el/los codigos de las transacciones que no habían sincronizado antes de ejecutar esta receta.
 
+![Imagen](https://cdn.icon-icons.com/icons2/281/PNG/256/Pizza-icon_30282.png)
 
-Este procedimiento almacenado actualiza el JSON y le asocia el TcmCodigo correcto para corregir la transacción.
+_Este procedimiento almacenado actualiza el JSON y le asocia el TcmCodigo correcto para corregir la transacción._
 
