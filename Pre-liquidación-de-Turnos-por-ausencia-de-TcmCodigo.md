@@ -89,7 +89,7 @@ En caso que una transacción se quede represada en la base de datos SINCRO de la
 
    ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571956207/DB8_hosy3x.png)
 
-##¿Cómo saber si ya sincronizaron las transacciones?
+## ¿Cómo saber si ya sincronizaron las transacciones?
 
 1. En una nueva pestaña del navegador diríjase a la barra de búsqueda y ejecute la URL en el orden: _**IP de la maquina Virtual:Puerto de red asignado/#/login**_
 
