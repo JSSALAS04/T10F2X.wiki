@@ -89,7 +89,9 @@ En caso que una transacción se quede represada en la base de datos SINCRO de la
 
    ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571956207/DB8_hosy3x.png)
 
+##¿Cómo saber si ya sincronizaron las transacciones?
+
+1. 
 
 
-
-_El procedimiento almacenado básicamente actualiza el JSON y le asocia el TcmCodigo correcto y corrige la transacción._
+Este procedimiento almacenado actualiza el JSON y le asocia el TcmCodigo correcto para corregir la transacción.
