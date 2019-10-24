@@ -85,4 +85,11 @@ En caso que una transacción se quede represada en la base de datos SINCRO de la
      
    ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571955696/DB7_wynnql.png)
 
+6. Luego diríjase a la barra de opciones (Ubicada en la parte superior de la pantalla) de SQL server y dé clic de en el botón **_Execute_** o **_Ejecutar_**.
+
+   ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571956207/DB8_hosy3x.png)
+
+
+
+
 _El procedimiento almacenado básicamente actualiza el JSON y le asocia el TcmCodigo correcto y corrige la transacción._
