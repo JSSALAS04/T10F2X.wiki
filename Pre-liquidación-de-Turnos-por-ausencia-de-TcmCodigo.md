@@ -71,7 +71,7 @@ En caso que una transacción se quede represada en la base de datos SINCRO de la
 
     `GO`
 
-   * Selecciona todo el código anterior y punza las teclas **_Ctrl+C_**
+   * Selecciona todo el código anterior y punza las teclas **_Ctrl+C_** o también puedes dar clic derecho sobre la selección del texto y seleccionar la opción 
 
 5.
 
