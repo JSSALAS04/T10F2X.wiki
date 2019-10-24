@@ -91,7 +91,20 @@ En caso que una transacción se quede represada en la base de datos SINCRO de la
 
 ##¿Cómo saber si ya sincronizaron las transacciones?
 
-1. 
+1. En una nueva pestaña del navegador diríjase a la barra de búsqueda y ejecute la URL en el orden: _**IP de la maquina Virtual:Puerto de red asignado/#/login**_
+
+   * **Ejemplo:** `http://10.0.126.89:4200/#/login` 
+
+2. En el panel derecho seleccione el panel de _"Peajes"_
+
+![IMAGEN 10](https://res.cloudinary.com/djb5dkbyj/image/upload/c_thumb,w_200,g_face/v1571847780/opcion_reporting4_hg36zo.jpg)
+
+luego dé clic en la opción _"Gestión turno"_
+
+![IMAGEN 5](https://res.cloudinary.com/djb5dkbyj/image/upload/c_thumb,w_200,g_face/v1571957102/DB9_qrcjv2.png)  
+
+por último dé clic en la opción  _"Panel Auditoria"_ o _"Panel Auditoria turno"_ y filtre por el/los codigos de las transacciones que no habían sincronizado antes de ejecutar esta receta.
 
 
 Este procedimiento almacenado actualiza el JSON y le asocia el TcmCodigo correcto para corregir la transacción.
+
