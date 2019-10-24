@@ -71,8 +71,13 @@ En caso que una transacción se quede represada en la base de datos SINCRO de la
 
     `GO`
 
-   * Selecciona todo el código anterior y punza las teclas **_Ctrl+C_** o también puedes dar clic derecho sobre la selección del texto y seleccionar la opción 
+   * Selecciona todo el código anterior y punza las teclas **_Ctrl+C_** o también puedes dar clic derecho sobre la 
+   selección del texto y seleccionar la opción **_Copiar_**
 
-5.
+ ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571954965/DB5_eeyqvr.png)
+
+5. Diríjase al gestor de Base de Datos de la vía y en la consulta en blanco previamente abierta, pegue el texto anteriormente copiado, al realizar éste paso podrá visualizar algo así:
+
+
 
 _El procedimiento almacenado básicamente actualiza el JSON y le asocia el TcmCodigo correcto y corrige la transacción._
