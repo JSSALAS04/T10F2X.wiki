@@ -1,0 +1,78 @@
+En caso que una transacción se quede represada en la base de datos SINCRO de la vía, es por que posiblemente no cumple criterios de estructura. Hoy mostraremos la manera de sincronizar cuando el campo ausente sea TcmCódigo.
+
+## Antes de comenzar...
+1. Asegúrese de conocer la IP de acceso local de la vía, en caso de no conocerla consulte con su técnico de confianza en F2X.
+2. Asegúrese de conocer las credenciales de acceso y genere una conexión a la base de datos de la vía involucrada
+    * Si aún no sabe como validar el item anterior acceda a la siguiente receta [receta](EjemplorecetaWeb.com)
+
+## ¿Como sincronizar las transacciones?
+1. Una vez generada la conexión con la base de datos de la estación o la vía involucrada, por favor seleccione la carpeta **_Databases_**
+   ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571952855/DB2_xf4k0m.png)
+2. Una vez se desplieguen las diferentes bases de datos que contiene la Via, dé clic derecho sobre la base de datos  `T10_VIA_MOD_PEAJE` para desplegar el siguiente menú de acciones:
+
+   ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571953333/DB3_vsoi8b.png)
+3. Seleccione la opción `New query` o `Nueva consulta`
+
+4. Al ejecutar el punto anterior, podrá visualizar en pantalla un espacio en blanco asi:
+   
+   ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/c_thumb,w_200,g_face/v1571953790/DB4_w97qxd.png)
+
+   * A continuación te mostramos el procedimiento almacenado que ejecuta la sincronización entre Via y estación:
+
+   `-- =============================================`
+
+    `-- Author: JONATHAN DAZA VALLEJO`
+
+    `-- Create date: 2019-09-28`
+
+    `-- Description: PROCEDIMEINTO ALMACENADO PARA`
+
+    `CORREGIR LAS TRANSACCIONES QUE TENGAN TCMID`
+
+    `NULO`
+
+    `-- =============================================`
+
+    `CREATE PROCEDURE Tool_CorregirTransaccionSinTcmId`
+
+    `@traCodigo DECIMAL(15,0)`
+
+    `AS`
+
+    `BEGIN`
+
+    `DECLARE`
+
+    `@TcmCodigo as varchar(20),`
+
+    `@TcmId as int`
+
+    `select @TcmCodigo=TcmCodigo,@TcmId=a.TcmId from trTransaccionDetalle a inner join coTipoCliente b on 
+     (a.TcmId=b.TcmId)`
+ 
+    `where TraCodigo=@traCodigo if (isnull(@TcmCodigo,&#39;&#39;)=&#39;&#39;)`
+
+    `begin`
+
+    `print (&#39;no se encontró el tmc codigo par ala transacción&#39;)`
+
+    `return`
+
+    `end`
+
+
+    `UPDATE trTransaccion set TcmId_Tabulado=@TcmId where TraCodigo=@traCodigo`
+
+    `UPDATE T10_VIA_SINCRO.sincro.siMensaje SET Objeto=REPLACE(Objeto,&#39;&quot;TcmCodigo&quot;:null&#39;, 
+    &#39;&quot;TcmCodigo&quot;:&quot;&#39;+ @TcmCodigo+&#39;&quot;&#39;),estado=10 WHERE Estado=20 and Objeto like 
+    &#39;%&#39;+@TcmCodigo+&#39;%&#39; `
+
+    `END`
+
+    `GO`
+
+   * Selecciona todo el código anterior y punza las teclas **_Ctrl+C_**
+
+5.
+
+_El procedimiento almacenado básicamente actualiza el JSON y le asocia el TcmCodigo correcto y corrige la transacción._
