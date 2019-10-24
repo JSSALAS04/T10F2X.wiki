@@ -33,10 +33,9 @@ Para activar permisos de reportes de manera local será necesario comprobar la c
 
 7. Seleccione la opción ![IMAGEN 2](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571785318/opcion_reporting2_othncc.jpg) y dé clic en guardar.
 
-![Imagen](https://cdn.icon-icons.com/icons2/281/PNG/256/Pizza-icon_30282.png)
-
 8. Realice nuevamente los pasos 3,4,5,6 y 7 para la carpeta _**T10hist**_.
 
+![Imagen](https://cdn.icon-icons.com/icons2/281/PNG/256/Pizza-icon_30282.png) 
 
 _No olvide que ésta receta puede utilizarla en cualquier estación o CCO._
 
