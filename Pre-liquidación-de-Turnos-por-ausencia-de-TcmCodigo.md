@@ -3,7 +3,7 @@ En caso que una transacción se quede represada en la base de datos SINCRO de la
 ## Antes de comenzar...
 1. Asegúrese de conocer la IP de acceso local de la vía, en caso de no conocerla consulte con su técnico de confianza en F2X.
 2. Asegúrese de conocer las credenciales de acceso y genere una conexión a la base de datos de la vía involucrada
-    * Si aún no sabe como validar el item anterior acceda a la siguiente receta [receta](EjemplorecetaWeb.com)
+    * Si aún no sabe como validar el item anterior acceda a la siguiente [receta](EjemplorecetaWeb.com)
 
 ## ¿Como sincronizar las transacciones?
 1. Una vez generada la conexión con la base de datos de la estación o la vía involucrada, por favor seleccione la carpeta **_Databases_**
