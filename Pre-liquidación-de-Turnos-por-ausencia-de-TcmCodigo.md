@@ -66,9 +66,7 @@ En caso que una transacción se quede represada en la base de datos SINCRO de la
     `UPDATE T10_VIA_SINCRO.sincro.siMensaje SET Objeto=REPLACE(Objeto,&#39;&quot;TcmCodigo&quot;:null&#39;, 
     &#39;&quot;TcmCodigo&quot;:&quot;&#39;+ @TcmCodigo+&#39;&quot;&#39;),estado=10 WHERE Estado=20 and Objeto like 
     &#39;%&#39;+@TcmCodigo+&#39;%&#39; `
-
     `END`
-
     `GO`
 
    * Seleccione todo el código anterior y pulze las teclas **_Ctrl+C_** o también puede dar clic derecho sobre la 
