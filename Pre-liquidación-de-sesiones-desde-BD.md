@@ -4,7 +4,8 @@ Cuando una sesión no ha sincronizado su pre liquidación con la estación, es p
 1. Asegúrese de conocer la IP de acceso local de la vía y la estación, en caso de no conocerla consulte con su técnico de confianza en F2X.
 2. Asegúrese de conocer las credenciales de acceso y genere una conexión a la base de datos de la vía y la estación involucrada.
     * Si aún no sabe como validar el item anterior acceda a la siguiente receta [receta](EjemplorecetaWeb.com)
-3. Asegúrese de conocer el número de la sesión que no se ha pre liquidado, si aún no sabe como consultarla por favor diríjase a la siguiente [receta](EjemplorecetaWeb.com)
+3. Asegúrese de conocer el número de la sesión que no se ha pre liquidado.
+    * Si aún no sabe como validar el item anterior acceda a la siguiente receta [receta](EjemplorecetaWeb.com)
 
 ## ¿Como preliquidar la sesión?
 1. Una vez generada la conexión con la base de datos de la estación o la vía involucrada, por favor seleccione la carpeta **_Databases_**
@@ -84,7 +85,7 @@ Cuando una sesión no ha sincronizado su pre liquidación con la estación, es p
 
    ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1572033548/Sesi%C3%B3n_3_ezkjhx.png)
 
-## ¿Cómo saber si ya sincronizaron las transacciones?
+## ¿Cómo saber si pre liquidó la sesión?
 
 1. En una nueva pestaña del navegador diríjase a la barra de búsqueda y ejecute la URL en el orden: _**IP de la maquina Virtual:Puerto de red asignado/#/login**_
 
@@ -98,8 +99,8 @@ luego dé clic en la opción _"Gestión turno"_
 
 ![IMAGEN 5](https://res.cloudinary.com/djb5dkbyj/image/upload/c_thumb,w_200,g_face/v1571957102/DB9_qrcjv2.png)  
 
-por último dé clic en la opción  _"Panel Auditoria"_ o _"Panel Auditoria turno"_ y filtre por el/los codigos de las transacciones que no habían sincronizado antes de ejecutar esta receta.
+por último dé clic en la opción  _"Panel Preliquidación"_ y filtre por los campos que considere significativos para ubicar la sesión que no estaba pre liquidada.
 
-![Imagen](https://cdn.icon-icons.com/icons2/281/PNG/256/Pizza-icon_30282.png)
+![Imagen](https://res.cloudinary.com/djb5dkbyj/image/upload/v1572034934/Sesi%C3%B3n_4_fwbsuj.png)
 
-_Recuerde que el script deberá ejecutarse en Vía y Estación ._
+_Recuerde que el script deberá ejecutarse en Vía y Estación._
