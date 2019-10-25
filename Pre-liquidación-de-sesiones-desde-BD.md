@@ -66,11 +66,11 @@ Cuando una sesión no ha sincronizado su pre liquidación con la estación, es p
    * Seleccione todo el código anterior y pulze las teclas **_Ctrl+C_** o también puede dar clic derecho sobre la 
    selección del texto y seleccionar la opción **_Copiar_**
 
- ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571954965/DB5_eeyqvr.png)
+ ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1572033380/Sesi%C3%B3n_2_hk9q7u.png)
 
-5. Diríjase al gestor de Base de Datos de la vía y en la consulta en blanco previamente abierta, pegue el texto anteriormente copiado, al realizar éste paso podrá visualizar algo similar a esto:
+5. Diríjase al gestor de Base de Datos de la vía y/o estación y en la consulta en blanco previamente abierta, pegue el texto anteriormente copiado, al realizar éste paso podrá visualizar algo similar a esto:
 
- ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571955466/DB6_au3v9s.png)
+ ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1572033231/Sesi%C3%B3n_1_ea75hl.png)
 
    * Si no sabe cómo pegar un texto por favor pulze las teclas **_Ctrl+V_** o también puede dar clic derecho sobre la 
       consulta en blanco y seleccionar la opción **_Pegar_** o **_Paste_** del menú de opciones.
@@ -79,7 +79,7 @@ Cuando una sesión no ha sincronizado su pre liquidación con la estación, es p
 
 6. Luego diríjase a la barra de opciones (Ubicada en la parte superior de la pantalla) de SQL server y dé clic de en el botón **_Execute_** o **_Ejecutar_**.
 
-   ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571956207/DB8_hosy3x.png)
+   ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1572033548/Sesi%C3%B3n_3_ezkjhx.png)
 
 ## ¿Cómo saber si ya sincronizaron las transacciones?
 
