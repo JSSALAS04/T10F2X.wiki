@@ -4,6 +4,7 @@ Cuando una sesión no ha sincronizado su pre liquidación con la estación, es p
 1. Asegúrese de conocer la IP de acceso local de la vía y la estación, en caso de no conocerla consulte con su técnico de confianza en F2X.
 2. Asegúrese de conocer las credenciales de acceso y genere una conexión a la base de datos de la vía y la estación involucrada.
     * Si aún no sabe como validar el item anterior acceda a la siguiente receta [receta](EjemplorecetaWeb.com)
+3. Asegúrese de conocer el número de la sesión que no se ha pre liquidado, si aún no sabe como consultarla por favor diríjase a la siguiente [receta](EjemplorecetaWeb.com)
 
 ## ¿Como preliquidar la sesión?
 1. Una vez generada la conexión con la base de datos de la estación o la vía involucrada, por favor seleccione la carpeta **_Databases_**
@@ -63,6 +64,8 @@ Cuando una sesión no ha sincronizado su pre liquidación con la estación, es p
 
     `GO`   
 
+   * Por favor tenga en cuenta que el valor **_1007100002647 _** la sentencia  **`declare @sesCodigo as numeric (13,0)=1007100002647`** ubicada en la primer linea del SCRIPT, es sólo un ejemplo, en Éste espacio usted deberá sobrescribir el número de la sesión que no ha pre liquidado.
+
    * Seleccione todo el código anterior y pulze las teclas **_Ctrl+C_** o también puede dar clic derecho sobre la 
    selección del texto y seleccionar la opción **_Copiar_**
 
@@ -99,4 +102,4 @@ por último dé clic en la opción  _"Panel Auditoria"_ o _"Panel Auditoria turn
 
 ![Imagen](https://cdn.icon-icons.com/icons2/281/PNG/256/Pizza-icon_30282.png)
 
-_Este procedimiento almacenado actualiza el JSON y le asocia el TcmCodigo correcto para corregir la transacción._
+_Recuerde que el script deberá ejecutarse en Vía y Estación ._
