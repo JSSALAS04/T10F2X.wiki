@@ -70,7 +70,7 @@ Cuando una sesión no ha sincronizado su pre liquidación con la estación, es p
 
 5. Diríjase al gestor de Base de Datos de la vía y/o estación y en la consulta en blanco previamente abierta, pegue el texto anteriormente copiado, al realizar éste paso podrá visualizar algo similar a esto:
 
- ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1572033231/Sesi%C3%B3n_1_ea75hl.png)
+ ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/c_thumb,w_200,g_face/v1572033231/Sesi%C3%B3n_1_ea75hl.png)
 
    * Si no sabe cómo pegar un texto por favor pulze las teclas **_Ctrl+V_** o también puede dar clic derecho sobre la 
       consulta en blanco y seleccionar la opción **_Pegar_** o **_Paste_** del menú de opciones.
