@@ -57,7 +57,7 @@ seleccione la opción Mensajería y por último seleccione la opción mensajes
 
 ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/c_thumb,w_200,g_face/v1571953790/DB4_w97qxd.png)
 
-   * A continuación te mostramos el procedimiento almacenado que ejecuta la sincronización entre Via y estación:
+   * A continuación te mostramos la consulta que deberá copiar y pegar en su query en blanco, para validar si la sincronización del arqueo fue exitoso. 
 
 `declare @trocodigo as decimal`
 
