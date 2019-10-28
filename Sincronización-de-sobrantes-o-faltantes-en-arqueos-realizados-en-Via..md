@@ -1,0 +1,7 @@
+Cuando un sobrante o faltante no swe evidencia en la impresión de un arqueo en Via, será necesario hacer validaciones antes de generar ajustes, a continuación le mostramos una receta completa para solucionar éste inconveniente:
+
+
+## Antes de comenzar...
+1. Asegurese de conocer la IP de acceso local a la Via y a la Estación, en caso de no conocerla consulte con su técnico de confianza en F2X.
+2. Genere una conexión con la IP de acceso local utilice herramientas de uso facil, le recomendamos usar TeamViewer, si usted no sabe cómo conectarse con la herramienta mencionada  acceda acceda a la siguiente [receta.](ejemplolink.com) .
+3. Asegúrese de conocer cualquier usuario con acceso al portal web de T10 de lo contrario solicitelo con su técnico de confianza. 
