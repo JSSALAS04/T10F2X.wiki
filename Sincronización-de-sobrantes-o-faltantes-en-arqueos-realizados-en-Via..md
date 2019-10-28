@@ -1,4 +1,4 @@
-Cuando un sobrante o faltante no swe evidencia en la impresión de un arqueo en Via, será necesario hacer validaciones antes de generar ajustes, a continuación le mostramos una receta completa para solucionar éste inconveniente:
+Cuando un sobrante o faltante no se evidencia en la impresión de un arqueo en Via, será necesario hacer validaciones antes de generar ajustes, a continuación le mostramos una receta completa para solucionar éste inconveniente:
 
 
 ## Antes de comenzar...
