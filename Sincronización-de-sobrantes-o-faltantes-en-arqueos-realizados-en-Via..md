@@ -36,7 +36,7 @@ seleccione la opción Mensajería y por último seleccione la opción mensajes
 
    * Tenga en cuenta que todos los mensajes no sincronizarán de inmediato, cada uno de ellos tendrá un tiempo promedio y en orden consecutivo.
 
- * Si no existen mensajes encolados en última opción tendrá que sincronizar con ayuda de la herramienta Postman con la URL _http:// IP:puerto del Carril/Api/Numero de Vía/AyudanteSincronizador/Arqueo/ID o numero de la sesión_
+ * Si no existen mensajes encolados en última opción tendrá que sincronizar con ayuda de la herramienta Postman con la URL _http:// IP:puerto/Api/Numero de Vía/AyudanteSincronizador/Arqueo/ID o numero de la sesión_
 
    * Ejemplo: `http://10.0.144.11:9097/Api/V1/AyudanteSincronizador/Arqueo/1001100002870`
 
