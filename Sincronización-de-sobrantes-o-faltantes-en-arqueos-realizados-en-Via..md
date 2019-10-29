@@ -40,6 +40,8 @@ seleccione la opción Mensajería y por último seleccione la opción mensajes
 
    * Ejemplo: `http://10.0.144.11:9097/Api/V1/AyudanteSincronizador/Arqueo/1001100002870`
 
+_Si la sesión ya fue pre-liquidada se debe volver a preliquidar, por lo que se debe eliminar el retiro creado en la pre-liquidación (de tipo EST) y cambiar el estado de la sesión en 20._
+
 ## ¿Cómo saber si ya sincronizaron los valores faltantes?
 
 1. Genere una conexión a la Base de Datos de la estación.
@@ -47,13 +49,13 @@ seleccione la opción Mensajería y por último seleccione la opción mensajes
 
    ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571952855/DB2_xf4k0m.png)
 
-2. Una vez se desplieguen las diferentes bases de datos que contiene la estación, dé clic derecho sobre la base de datos  `T10_VIA_MOD_PEAJE` para desplegar el siguiente menú de acciones:
+3. Una vez se desplieguen las diferentes bases de datos que contiene la estación, dé clic derecho sobre la base de datos  `T10_VIA_MOD_PEAJE` para desplegar el siguiente menú de acciones:
 
    ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/v1571953333/DB3_vsoi8b.png)
 
-3. Seleccione la opción `New query` o `Nueva consulta`
+4. Seleccione la opción `New query` o `Nueva consulta`
 
-4. Al ejecutar el punto anterior, podrá visualizar en pantalla un espacio en blanco asi:
+5. Al ejecutar el punto anterior, podrá visualizar en pantalla un espacio en blanco asi:
 
 ![Imagen print](https://res.cloudinary.com/djb5dkbyj/image/upload/c_thumb,w_200,g_face/v1571953790/DB4_w97qxd.png)
 
