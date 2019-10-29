@@ -77,7 +77,7 @@ _Si la sesión ya fue pre-liquidada se debe volver a preliquidar, por lo que se 
 
 `select * from [10.0.144.11].[T10_VIA_MOD_PEAJE].dbo.trarqueo arq join [10.0.144.11].[T10_VIA_MOD_PEAJE].dbo.trsesion ses on arq.SesCodigo = ses.SesCodigo where arq.TroCodigo = @trocodigo and ses.ViaId = @viaId`
 
-   * Tenga en cuenta que `@trocodigo` y `@viaId` declarados anteriormente son sólo ejemplares, para su consulta propia deberá introducir el código del arqueo y el de la vía respectivamente.
+   * Tenga en cuenta que las IP de la consulta deben ser cambiadas por las de la Via, que `@trocodigo` y `@viaId` declarados anteriormente son sólo ejemplares y que  para su consulta propia deberá introducir el código del arqueo y el de la vía respectivamente.
 
 
 ![Imagen](https://cdn.icon-icons.com/icons2/281/PNG/256/Pizza-icon_30282.png)
