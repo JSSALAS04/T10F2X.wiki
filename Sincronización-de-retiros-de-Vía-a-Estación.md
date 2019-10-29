@@ -63,4 +63,7 @@ _Si la sesión ya fue pre-liquidada se debe volver a preliquidar, por lo que se 
 
      * Tenga en cuenta que _retcodigo_ y  _SesCodigo_ corresponden a los códigos del Retiro y la sesión (Respectivamente) anteriormente liquidados con el retiro erroneo.
 
+![Imagen](https://cdn.icon-icons.com/icons2/281/PNG/256/Pizza-icon_30282.png)
+
+
 
