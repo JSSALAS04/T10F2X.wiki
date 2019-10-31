@@ -110,3 +110,7 @@ La siguiente receta podrá realizarse para reliquidar el arqueo y la sesión del
 `update trSesionDetalle set Faltante = 0, Sobrante=@SobranteFaltanteSesionDetalle where SedCodigo = @sescodigo and Activo = 1`
 
 `END`
+
+6. Tenga en cuenta que _SesCodigo_ corresponde al código de la sesión preliquidados con el faltante no real, para realizar esta receta deberá cambiar el valor del campo por el de la sesión correspondiente.
+
+![Imagen](https://cdn.icon-icons.com/icons2/281/PNG/256/Pizza-icon_30282.png)
