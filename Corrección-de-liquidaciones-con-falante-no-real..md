@@ -40,15 +40,15 @@ La siguiente receta podrá realizarse para reliquidar el arqueo y la sesión del
 
 `Declare @SobranteFaltanteSesionDetalle as float`
 
-`select @ValorTabulado = SUM(Valor_Tabulado) from trTransaccion where SesCodigo = @sescodigo and Tipo = &#39;TA&#39; and` FpgId_Tabulado = 1 and Estado &lt;&gt; 30`
+`select @ValorTabulado = SUM(Valor_Tabulado) from trTransaccion where SesCodigo = @sescodigo and Tipo = &#39;TA&#39; and FpgId_Tabulado = 1 and Estado &lt;&gt; 30`
 
-`select @ValorRetirosEnPeriodo = SUM(Valor) from trRetiro where SesCodigo = @sescodigo and Estado = 20 and Tipo =` &#39;VIA&#39;`
+`select @ValorRetirosEnPeriodo = SUM(Valor) from trRetiro where SesCodigo = @sescodigo and Estado = 20 and Tipo =` &#39;VIA&#39; `
 
 `select @ValorCaja = ValorCaja from trArqueo where SesCodigo = @sescodigo and Tipo = &#39;FIN&#39; set @SobranteFaltanteArqueo = (@ValorCaja + @ValorRetirosEnPeriodo)-@ValorTabulado IF (@SobranteFaltanteArqueo = 0)`
 
 `BEGIN`
 
-`update trArqueo set ValorRetirosEnPeriodo = @ValorRetirosEnPeriodo, ValorTabulado = @ValorTabulado, Sobrante=0,Faltante=0 where SesCodigo = @sescodigo and Tipo = &#39;FIN&#39;`
+`update trArqueo set ValorRetirosEnPeriodo = @ValorRetirosEnPeriodo, ValorTabulado = @ValorTabulado, Sobrante=0,Faltante=0 where SesCodigo = @sescodigo and Tipo = &#39;FIN&#39; `
 
 `END`
 
@@ -56,38 +56,57 @@ La siguiente receta podrá realizarse para reliquidar el arqueo y la sesión del
 
 `BEGIN`
 
-`update trArqueo set ValorRetirosEnPeriodo = @ValorRetirosEnPeriodo, ValorTabulado = @ValorTabulado, Sobrante=0,Faltante=(@SobranteFaltanteArqueo*-1) where SesCodigo = @sescodigo and Tipo = &#39;FIN&#39;`
+`update trArqueo set ValorRetirosEnPeriodo = @ValorRetirosEnPeriodo, ValorTabulado = @ValorTabulado, Sobrante=0,Faltante=(@SobranteFaltanteArqueo*-1) where SesCodigo = @sescodigo and Tipo = &#39;FIN&#39; `
 `END`
-`ELSE`
+
+`ELSE`}
+
 `BEGIN`
-`update trArqueo set ValorRetirosEnPeriodo = @ValorRetirosEnPeriodo, ValorTabulado = @ValorTabulado, Sobrante=@SobranteFaltanteArqueo,Faltante=0 where SesCodigo = @sescodigo and Tipo = &#39;FIN&#39;`
+
+`update trArqueo set ValorRetirosEnPeriodo = @ValorRetirosEnPeriodo, ValorTabulado = @ValorTabulado, Sobrante=@SobranteFaltanteArqueo,Faltante=0 where SesCodigo = @sescodigo and Tipo = &#39;FIN&#39; `
 
 `END`
 
-`select @ValorAuditado = SUM(COALESCE(Valor_auditado,Valor_Tabulado)) from trTransaccion where SesCodigo = @sescodigo and Tipo = &#39;TA&#39; and FpgId_Tabulado = 1 /*efectivo*/ and Estado &lt;&gt; 30`
+`select @ValorAuditado = SUM(COALESCE(Valor_auditado,Valor_Tabulado)) from trTransaccion where SesCodigo = @sescodigo and Tipo = &#39;TA&#39; and FpgId_Tabulado = 1 /*efectivo*/ and Estado &lt;&gt; 30 `
 
 `/*anulado*/`
 
 `select @ValorTotalRetiros = SUM(Valor) FROM trRetiro WHERE SesCodigo = @sescodigo AND Estado = 20`
+
 `/*activo*/`
+
 `set @SobranteFaltanteSesionDetalle = @ValorTotalRetiros - @ValorAuditado` 
---select * from trSesionDetalle where SesCodigo = @sescodigo and Activo = 1 `
+
+`--select * from trSesionDetalle where SesCodigo = @sescodigo and Activo = 1 `
 
     * Tenga en cuenta que si es Sobrante deberá ejecutar 
+
 `--update trSesionDetalle set Faltante = 0, Sobrante=12900 where SedCodigo = 100410001129501`
+
     * Tenga en cuenta que si es Faltante
+
 `--update trSesionDetalle set Faltante = 0, Sobrante=12900 where SedCodigo = 100410001129501`
 
 `IF (@SobranteFaltanteSesionDetalle = 0)`
 
 `BEGIN`
+
 `update trSesionDetalle set Faltante = 0, Sobrante=0 where SedCodigo = @sescodigo and Activo = 1`
+
 `END`
+
 `ELSE IF (@SobranteFaltanteSesionDetalle &lt; 0)`
+
 `BEGIN`
+
 `update trSesionDetalle set Faltante = (@SobranteFaltanteSesionDetalle*-1), Sobrante=0 where SedCodigo = @sescodigo and Activo = 1`
+
 `END`
+
 `ELSE`
+
 `BEGIN`
+
 `update trSesionDetalle set Faltante = 0, Sobrante=@SobranteFaltanteSesionDetalle where SedCodigo = @sescodigo and Activo = 1`
+
 `END`
